@@ -10,7 +10,7 @@ The exchange above comes from this project: an agent that contacts customers who
 - 109 automated tests, including one that plays 20,000 random conversations and checks that no rule breaks.
 - AI customers act out 15 scenarios, then code checks and an LLM judge review each call.
 
-It works as a browser chat today. Voice is next. All customer data is made up.
+You can talk to it in a browser and it answers out loud. [Listen to recorded calls](https://utkrshsing2012.github.io/premium-voice-agent/). All customer data is made up.
 
 ### At work
 
